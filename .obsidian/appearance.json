@@ -1,5 +1,6 @@
 {
   "showRibbon": false,
   "cssTheme": "Things",
-  "interfaceFontFamily": ""
+  "interfaceFontFamily": "",
+  "baseFontSizeAction": true
 }
