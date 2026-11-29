@@ -1,5 +1,5 @@
 ---
-title: Partners map
+title: County map
 description: Map of Partners in Ceredigion
 draft: false
 translationKey: map
