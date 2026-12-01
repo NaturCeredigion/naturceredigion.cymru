@@ -10,7 +10,7 @@ categories:
   - Partnership
 type: news
 author: Gill Clark
-featured: true
+featured: false
 draft: false
 translationKey: Festival 2026 Diolch
 date: 2026-08-04T15:20:53+01:00

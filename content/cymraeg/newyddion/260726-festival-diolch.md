@@ -10,11 +10,11 @@ categories:
   - Partnership
 type: news
 author: Gill Clark
-featured: true
+featured: false
 draft: false
 translationKey: Festival 2026 Diolch
 date: 2026-08-04T15:20:53+01:00
-modified: 2026-09-11T16:59:34+01:00
+modified: 2026-12-01T12:36:10
 ---
 
 Diolch yn fawr iawn i bawb a ddaeth draw i **Ŵyl Natur Ceredigion** yn ystod **Wythnos Natur Cymru**! 

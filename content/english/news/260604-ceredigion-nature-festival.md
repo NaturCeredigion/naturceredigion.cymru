@@ -12,7 +12,7 @@ categories:
   - Partnership
 type: news
 author: Gill Clark
-featured: true
+featured: false
 draft: false
 translationKey: Ceredigion Nature Festival 2026
 date: 2026-06-04T14:02:29+01:00
