@@ -2,7 +2,7 @@
 title: We are on Facebook
 description: Finally, we have our own social media channel!
 image: https://res.cloudinary.com/naturceredigion/image/upload/v1795785699/261127-facebook-screenshot.webp
-altText: Screenshot of Ceredigion Nature Partnership Facebook page, with a big banner of photo of lots of people on a little boat
+altText: Screenshot of Ceredigion Nature Partnership Facebook page, with a big banner of photo of lots of people on a small boat
 caption: Partners on a wildlife boat trip at Newquay, at our quarterly meeting in April 2026
 tags:
   - SocialMedia
@@ -13,10 +13,10 @@ categories:
 type: news
 author: Jake Rayson
 featured: true
-draft: true
+draft: false
 translationKey: on-facebook
 date: 2026-11-28T13:01:09
-modified: 2026-11-29T23:09:18
+modified: 2026-12-01T12:35:06
 ---
 The fantastic news is that we have our own social media channel, a Facebook page [@NaturCeredigionNature](https://www.facebook.com/NaturCeredigionNature)! This means we can more easily share our content with our Partners and other folk interested in nature recovery, and we can also receive your insights, recommendations and news. Don’t forget to [follow us](https://www.facebook.com/NaturCeredigionNature) and tag us with the hashtag [#NaturCeredigion](https://www.facebook.com/search/top/?q=%23NaturCeredigion).
 
