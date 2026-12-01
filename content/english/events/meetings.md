@@ -12,7 +12,7 @@ date: 2026-11-11T10:44:00+00:00
 ---
 ## Next meetings
 *Tuesday Meetings: 10am-4pm.*
-- Tuesday 22nd January 2027 – Online
+- Tuesday 19th January 2027 – Online
 - Tuesday 20th April 2027 - TBC & hybrid
 
 The Ceredigion Local Nature Partnership (LNP) holds quarterly meetings that bring together members of the public, organisations and practitioners with a shared interest in nature.

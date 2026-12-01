@@ -13,7 +13,7 @@ date: 2026-11-11T10:44:00+00:00
 *Ymweliad y bartneriaeth â lloc yr Afancod yng Nghefn Garthenor ym mis Gorffennaf 2026*
 ## Cyfarfodydd nesaf
 _Cyfarfodydd dydd Mawrth: 10am-4pm._
-- Dydd Mawrth 22 Ionawr 2027 – A’r lein
+- Dydd Mawrth 19 Ionawr 2027 – A’r lein
 - Dydd Mawrth 20 Ebrill 2027 - TBC ac a’r lein
 
 Mae Partneriaeth Natur Leol (PNL) Ceredigion yn cynnal cyfarfodydd chwarterol sy'n dwyn ynghyd aelodau o'r cyhoedd, sefydliadau ac ymarferwyr sydd â diddordeb cyffredin mewn natur.
