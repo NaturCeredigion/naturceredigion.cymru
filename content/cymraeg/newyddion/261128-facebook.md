@@ -15,8 +15,8 @@ author: Jake Rayson
 featured: true
 draft: false
 translationKey: on-facebook
-date: 2026-12-01T10:01:09
-modified: 2026-12-01T12:38:01
+date: 2026-11-28T10:01:09
+modified: 2026-12-01T12:41:36
 ---
 Y newyddion gwych yw bod gennym ein sianel ein hunain ar y cyfryngau cymdeithasol, sef tudalen Facebook [@NaturCeredigionNature](https://www.facebook.com/NaturCeredigionNature)! Mae hyn yn golygu y gallwn rannu ein cynnwys yn haws gyda’n Partneriaid a phobl eraill sydd â diddordeb mewn adfer natur, a gallwn hefyd gael eich mewnwelediadau, eich argymhellion a’ch newyddion. Cofiwch ein [dilyn ni](https://www.facebook.com/NaturCeredigionNature) a’n tagio gyda’r hashnod [#NaturCeredigion](https://www.facebook.com/search/top/?q=%23NaturCeredigion).
 

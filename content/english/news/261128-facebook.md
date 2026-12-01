@@ -15,8 +15,8 @@ author: Jake Rayson
 featured: true
 draft: false
 translationKey: on-facebook
-date: 2026-12-01T10:01:09
-modified: 2026-12-01T12:38:46
+date: 2026-11-28T10:01:09
+modified: 2026-12-01T12:41:52
 ---
 The fantastic news is that we have our own social media channel, a Facebook page [@NaturCeredigionNature](https://www.facebook.com/NaturCeredigionNature)! This means we can more easily share our content with our Partners and other folk interested in nature recovery, and we can also receive your insights, recommendations and news. Don’t forget to [follow us](https://www.facebook.com/NaturCeredigionNature) and tag us with the hashtag [#NaturCeredigion](https://www.facebook.com/search/top/?q=%23NaturCeredigion).
 
