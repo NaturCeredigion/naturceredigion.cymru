@@ -22,8 +22,7 @@ penglais:
   points:
     principal: Principal Gate
 
-testsite:
-  name: Test Site
+gardd_gobaith:
+  name: Gardd Gobaith
   points:
-    testpoint: Test Point 1
-    testpoint2: Test Point 2
+    fence: Fence
