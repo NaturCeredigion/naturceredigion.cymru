@@ -13,12 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/english/docs/infrastructure/qrfpp.md",
+                "file": "content/newsletter/261204-en.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "qrfpp"
+              "title": "261204-en"
+            }
+          },
+          {
+            "id": "af7c300f0402322c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/english/news/261128-facebook.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "261128-facebook"
+            }
+          },
+          {
+            "id": "1a8923a6c42958ec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "content/english/docs/infrastructure/newsletter.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "newsletter"
             }
           }
         ]
@@ -188,14 +216,17 @@
   },
   "active": "ec6f0103b858662a",
   "lastOpenFiles": [
+    "content/english/docs/infrastructure/newsletter.md",
+    "content/newsletter/261204-en.md",
+    "content/english/news/261128-facebook.md",
+    "content/english/docs/infrastructure/qrfpp.md",
+    "content/newsletter",
     "content/english/docs/training/markdown.md",
     "content/english/docs/training/workshops.md",
     "public/en/docs/training/markdown/index.html",
     "public/en/docs/training/markdown",
     "public/en/docs/training/untitled/index.html",
     "public/en/docs/training/untitled",
-    "content/english/docs/infrastructure/newsletter.md",
-    "content/english/news/261128-facebook.md",
     "content/cymraeg/newyddion/261128-facebook.md",
     "content/cymraeg/newyddion/260604-ceredigion-nature-festival.md",
     "content/cymraeg/newyddion/260726-festival-diolch.md",
@@ -206,7 +237,6 @@
     "public/cy/tags/comms/index.xml",
     "public/cy/tags/socialmedia/page/1/index.html",
     "public/cy/tags/socialmedia/page/1",
-    "public/cy/tags/socialmedia/page",
     "content/english/news/260902-ceredigion-barn-owl-project.md",
     "content/english/news/260918-tree-warden-network.md",
     "content/english/partners/_index.md",

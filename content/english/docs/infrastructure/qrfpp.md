@@ -2,11 +2,12 @@
 title: QR code Fixed Point Photography
 description: How to add QRFPP
 date: 2026-09-18T15:05:46+01:00
-modified: 2026-12-02T10:42:54
+modified: 2026-12-02T16:19:58
 draft: false
 aliases:
   - /docs/qrfpp
 ---
+==moved to naturceredigion.cymru docs==
 ## Files
 - `/content/english/fpp/_content.gotmpl` - uploader
 - `/layouts/fpp/single.html` - template
