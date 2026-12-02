@@ -231,12 +231,13 @@
   },
   "active": "e34aabc9b60e7294",
   "lastOpenFiles": [
+    "content/english/sites/penglais-campus.md",
+    "content/english/projects/qrfpp.md",
+    "content/english/projects/wild-spaces.md",
+    "content/english/projects/resilient-grassland.md",
     "content/english/projects/_index.md",
     "content/english/projects/log-it-bin-it.md",
-    "content/english/projects/qrfpp.md",
     "content/english/events/meetings.md",
-    "content/english/projects/resilient-grassland.md",
-    "content/english/projects/wild-spaces.md",
     "content/newsletter/261204-en.md",
     "content/english/docs/infrastructure/newsletter.md",
     "content/english/news/261128-facebook.md",
@@ -265,7 +266,6 @@
     "assets/templates/profile.md",
     "assets/templates/project.md",
     "assets/templates/post.md",
-    "content/english/news/261130-.md",
-    "content/english/news/261201-.md"
+    "content/english/news/261130-.md"
   ]
 }
