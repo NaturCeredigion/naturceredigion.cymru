@@ -5,9 +5,9 @@ description: Logos, colours, fonts & usage for Ceredigion Nature Partnership
 aliases:
   - /fonts
   - /docs/fonts
-modified: 2026-11-20T21:37:56+00:00
+modified: 2026-12-03T17:23:11
 ---
 ## Heading
-Corben
+Libre Franklin
 ## Body
-Open Sans - *change to Droid Sans!*
+Lora
