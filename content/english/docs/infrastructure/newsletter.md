@@ -3,7 +3,7 @@ title: Newsletter process & infrastructure
 draft: false
 description: Things to consider whilst creating the newsletter in Buttondown
 date: 2026-09-18T15:05:46+01:00
-modified: 2026-12-08T12:09:10
+modified: 2026-12-08T12:21:39
 aliases:
   - /docs/newsletter
 ---
@@ -26,7 +26,7 @@ aliases:
 ### Item title Heading 3
 <figure><img src="https://assets.buttondown.email/images/49abfb91-ba54-4d05-84b8-f1802c2eea1f.webp?w=960&amp;fit=max" width="600" draggable="false"><figcaption>Image caption. Image 16:9 proportions. Include AltText</figcaption></figure>
 
-Copy, about 50 words, with [links](https://en.wikipedia.org/wiki/URL). Images should ideally be in [16:9 proportions](https://en.wikipedia.org/wiki/16:9_aspect_ratio), as this takes up less vertical space. The best format for image files is generally [WebP](https://en.wikipedia.org/wiki/WebP), and the image needs to be inserted using `… ➝ Markdown mode ➝ Fancy mode`. Add a caption and the AltText, then switch back to `Markdown mode`. You will then see the `figure`, `img` and `figcaption` HTML tags.
+Copy, about 50 words, with [links](https://en.wikipedia.org/wiki/URL). Images should ideally be in [16:9 proportions](https://en.wikipedia.org/wiki/16:9_aspect_ratio), as this takes up less vertical space. The best format for image files is generally [WebP](https://en.wikipedia.org/wiki/WebP), and the image needs to be inserted using `… ➝ Markdown mode ➝ Fancy mode`. Add a caption and the AltText, then switch back to `Markdown mode`. 
 
 *[Place name (OpenStreetMap)](https://www.openstreetmap.org/relation/77904), Address, Town, [Postcode (What3Words)](https://w3w.co/galaxies.trappings.mild)*  
 **Saturday 21st November 10am**
