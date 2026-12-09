@@ -3,7 +3,7 @@ title: Newsletter process & infrastructure
 draft: false
 description: Things to consider whilst creating the newsletter in Buttondown
 date: 2026-09-18T15:05:46+01:00
-modified: 2026-12-08T12:21:39
+modified: 2026-12-09T14:08:27
 aliases:
   - /docs/newsletter
 ---
@@ -46,6 +46,19 @@ Item title is 4-5 words. Copy, about 50 words, with [links](https://en.wikipedia
 [↑ Top ↑](#)
 ### 1.2 Call to Action (CTA)
 Intersperse these between long stretches
+
+---
+
+#### [Online Partnership Spring Meeting, 19 Jan 2027. Join us!]()
+
+#### [Ar-lein Cyfarfod Gwanwyn y Bartneriaeth, 19 Ion 2027. Ymunwch a ni!]()
+
+##### Partnership meeting dates
+- 20 April 2027 
+- 20 July 2027 
+- 19 October 2027 
+
+---
 
 #### [Dilynwch ni ar Facebook! #NaturCeredigion](https://www.facebook.com/NaturCeredigionNature)
 
