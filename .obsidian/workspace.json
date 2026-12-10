@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "aaab66fccd6613cc",
+        "id": "4d892ff241cb929f",
         "type": "tabs",
         "children": [
           {
-            "id": "f4494799467716d4",
+            "id": "d2b8f324c2621924",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "content/english/news/261209-agenda.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "261209-agenda"
             }
           }
         ]
@@ -182,6 +186,7 @@
       "bases:Create new base": false
     }
   },
+<<<<<<< HEAD
   "active": "f4494799467716d4",
   "lastOpenFiles": [
     "content/english/projects/qrfpp.md",
@@ -191,12 +196,32 @@
     "content/newsletter/261204-en.md",
     "README.sublime-project",
     "README.sublime-workspace",
+=======
+  "active": "d2b8f324c2621924",
+  "lastOpenFiles": [
+    "content/english/news/261209-agenda.md",
+    "content/english/docs/infrastructure/newsletter.md",
+    "content/newsletter/261204-cy.md",
+    "content/newsletter/261204-en.md",
+    "public/en/projects/qrfpp/index.html",
+    "public/en/projects/qrfpp",
+    "public/en/news/261204-clywedog-trail-cam-test/index.html",
+    "public/en/news/261204-clywedog-trail-cam-test",
+    "public/docs/markdown/index.html",
+    "public/docs/markdown",
+    "content/english/news/261204-clywedog-trail-cam-test.md",
+    "content/english/projects/qrfpp.md",
+>>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
     "content/english/sites/penglais-campus.md",
     "content/english/projects/wild-spaces.md",
     "content/english/projects/resilient-grassland.md",
     "content/english/projects/_index.md",
     "content/english/projects/log-it-bin-it.md",
     "content/english/events/meetings.md",
+<<<<<<< HEAD
+=======
+    "content/english/news/261128-facebook.md",
+>>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
     "content/english/docs/infrastructure/qrfpp.md",
     "content/newsletter",
     "content/english/docs/training/markdown.md",
@@ -204,21 +229,27 @@
     "public/en/docs/training/markdown/index.html",
     "public/en/docs/training/markdown",
     "public/en/docs/training/untitled/index.html",
-    "public/en/docs/training/untitled",
     "content/cymraeg/newyddion/261128-facebook.md",
     "content/cymraeg/newyddion/260604-ceredigion-nature-festival.md",
     "content/cymraeg/newyddion/260726-festival-diolch.md",
     "content/english/news/260604-ceredigion-nature-festival.md",
     "content/english/news/260726-festival-diolch.md",
+<<<<<<< HEAD
     "public/cy/tags/socialmedia/index.xml",
     "public/cy/tags/facebook/index.xml",
     "public/cy/tags/comms/index.xml",
+=======
+>>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
     "content/english/news/260902-ceredigion-barn-owl-project.md",
     "content/english/news/260918-tree-warden-network.md",
     "content/english/partners/_index.md",
     "content/english/partners/aberystwyth-university.md",
+<<<<<<< HEAD
     "assets/templates/profile.md",
     "assets/templates/project.md",
     "assets/templates/post.md"
+=======
+    "assets/templates/profile.md"
+>>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
   ]
 }
