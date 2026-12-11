@@ -1,13 +1,22 @@
 ---
-title: colours
+title: Colours
 draft: false
 description: Colour swatches for Ceredigion Nature Partnership
-modified: 2026-12-11T16:20:21
+modified: 2026-12-11T16:40:03
 aliases:
   - /docs/colours
   - /colours
+image: https://res.cloudinary.com/naturceredigion/image/upload/v1797007036/261211-partnership-swatch-colours.webp
+altText: Two colour swatches, primary colours and greys
+caption: Colours swatches for the Partnership
+tags:
+  - colour
+  - swatch
+  - palette
+  - color
+  - Partnership
 ---
-## Palettes
+## Swatches
 ### Primary
 ```palette
 #4470a2 Blue
