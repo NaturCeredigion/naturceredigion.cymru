@@ -283,8 +283,13 @@ a:hover {
   color: $green !important;
 }
 
-a:hover.btn-primary {
+a:hover.btn-primary, a:hover.btn-outline-primary, a:hover.page-link {
   background-color: $green !important;
   color: white !important;
   text-decoration: none;
 }
+
+.footer-news a:hover {
+  text-decoration: underline !important;
+}
+
