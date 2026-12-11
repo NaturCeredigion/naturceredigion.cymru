@@ -1,4 +1,12 @@
+// Variables
 $hilite: #ea4a2c;
+// Colors -- see
+$blue: #4470a2;
+$blue-cta: #4d7eb8;
+$blue-button: #7db3f2;
+$green: #68981b;
+$orange: #ea4a2c;
+$mustard: #e7e567;
 
 body {
   font-size: 16px;
@@ -265,4 +273,18 @@ a.text-dark:active {
   font-style: italic;
 }
 
+// Links
 
+// Main content
+main .content a, main .content a:link {
+  text-decoration: underline;
+}
+a:hover {
+  color: $green !important;
+}
+
+a:hover.btn-primary {
+  background-color: $green !important;
+  color: white !important;
+  text-decoration: none;
+}
