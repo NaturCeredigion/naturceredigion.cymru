@@ -1,24 +1,20 @@
 {
   "main": {
-    "id": "6faaed232545ca92",
+    "id": "f5a1ea74a7ef1435",
     "type": "split",
     "children": [
       {
-        "id": "4d892ff241cb929f",
+        "id": "ec8d558e587233af",
         "type": "tabs",
         "children": [
           {
-            "id": "d2b8f324c2621924",
+            "id": "1b0567191dd5128b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/english/news/261209-agenda.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "261209-agenda"
+              "title": "New tab"
             }
           }
         ]
@@ -27,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "805de41d03ab7df2",
+    "id": "20c0c16ebc4d2774",
     "type": "split",
     "children": [
       {
-        "id": "c755942fa992160c",
+        "id": "4d373f5f02fd8a51",
         "type": "tabs",
         "children": [
           {
-            "id": "f4379305e2a792d8",
+            "id": "acc4858268843db9",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +46,7 @@
             }
           },
           {
-            "id": "7ab8d484c19e10ab",
+            "id": "ef5a1d44c06fc3ba",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +63,7 @@
             }
           },
           {
-            "id": "2961cbef2cb326ad",
+            "id": "47b98651360f2e65",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,18 +79,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 384.5
+    "width": 300
   },
   "right": {
-    "id": "f26f86c3368f1b7c",
+    "id": "a229a7dc7bd2463a",
     "type": "split",
     "children": [
       {
-        "id": "7f1132354d6d650b",
+        "id": "0d7a14bf56faccfc",
         "type": "tabs",
         "children": [
           {
-            "id": "f999c1b1dde72ba4",
+            "id": "f82dc0558d02ce83",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -112,7 +108,7 @@
             }
           },
           {
-            "id": "0c1d815c39bfb22a",
+            "id": "f56306484d159289",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -125,7 +121,7 @@
             }
           },
           {
-            "id": "05131266e51e4532",
+            "id": "f4af508170c250b6",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -140,7 +136,7 @@
             }
           },
           {
-            "id": "74a40cddcaf60dbe",
+            "id": "bd71fcac83361e73",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -154,7 +150,7 @@
             }
           },
           {
-            "id": "0217193286ef173b",
+            "id": "01bd5f4dd2de5639",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -176,80 +172,17 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "color-preview:Open panel": false
     }
   },
-<<<<<<< HEAD
-  "active": "f4494799467716d4",
-  "lastOpenFiles": [
-    "content/english/projects/qrfpp.md",
-    "content/english/docs/infrastructure/newsletter.md",
-    "content/english/docs/branding/fonts.md",
-    "content/english/news/261128-facebook.md",
-    "content/newsletter/261204-en.md",
-    "README.sublime-project",
-    "README.sublime-workspace",
-=======
-  "active": "d2b8f324c2621924",
-  "lastOpenFiles": [
-    "content/english/news/261209-agenda.md",
-    "content/english/docs/infrastructure/newsletter.md",
-    "content/newsletter/261204-cy.md",
-    "content/newsletter/261204-en.md",
-    "public/en/projects/qrfpp/index.html",
-    "public/en/projects/qrfpp",
-    "public/en/news/261204-clywedog-trail-cam-test/index.html",
-    "public/en/news/261204-clywedog-trail-cam-test",
-    "public/docs/markdown/index.html",
-    "public/docs/markdown",
-    "content/english/news/261204-clywedog-trail-cam-test.md",
-    "content/english/projects/qrfpp.md",
->>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
-    "content/english/sites/penglais-campus.md",
-    "content/english/projects/wild-spaces.md",
-    "content/english/projects/resilient-grassland.md",
-    "content/english/projects/_index.md",
-    "content/english/projects/log-it-bin-it.md",
-    "content/english/events/meetings.md",
-<<<<<<< HEAD
-=======
-    "content/english/news/261128-facebook.md",
->>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
-    "content/english/docs/infrastructure/qrfpp.md",
-    "content/newsletter",
-    "content/english/docs/training/markdown.md",
-    "content/english/docs/training/workshops.md",
-    "public/en/docs/training/markdown/index.html",
-    "public/en/docs/training/markdown",
-    "public/en/docs/training/untitled/index.html",
-    "content/cymraeg/newyddion/261128-facebook.md",
-    "content/cymraeg/newyddion/260604-ceredigion-nature-festival.md",
-    "content/cymraeg/newyddion/260726-festival-diolch.md",
-    "content/english/news/260604-ceredigion-nature-festival.md",
-    "content/english/news/260726-festival-diolch.md",
-<<<<<<< HEAD
-    "public/cy/tags/socialmedia/index.xml",
-    "public/cy/tags/facebook/index.xml",
-    "public/cy/tags/comms/index.xml",
-=======
->>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
-    "content/english/news/260902-ceredigion-barn-owl-project.md",
-    "content/english/news/260918-tree-warden-network.md",
-    "content/english/partners/_index.md",
-    "content/english/partners/aberystwyth-university.md",
-<<<<<<< HEAD
-    "assets/templates/profile.md",
-    "assets/templates/project.md",
-    "assets/templates/post.md"
-=======
-    "assets/templates/profile.md"
->>>>>>> 986a723a4ca0f3e1d628a576147cc0bb7213f215
-  ]
+  "active": "1b0567191dd5128b",
+  "lastOpenFiles": []
 }

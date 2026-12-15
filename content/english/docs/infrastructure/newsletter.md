@@ -3,7 +3,7 @@ title: Newsletter process & infrastructure
 draft: false
 description: Things to consider whilst creating the newsletter in Buttondown
 date: 2026-09-18T15:05:46+01:00
-modified: 2026-12-09T14:08:27
+modified: 2026-12-11T14:10:04
 aliases:
   - /docs/newsletter
 ---
@@ -30,6 +30,8 @@ Copy, about 50 words, with [links](https://en.wikipedia.org/wiki/URL). Images sh
 
 *[Place name (OpenStreetMap)](https://www.openstreetmap.org/relation/77904), Address, Town, [Postcode (What3Words)](https://w3w.co/galaxies.trappings.mild)*  
 **Saturday 21st November 10am**
+
+---
 
 Markdown mode looks like this:
 ```
