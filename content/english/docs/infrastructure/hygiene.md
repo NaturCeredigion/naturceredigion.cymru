@@ -2,7 +2,7 @@
 title: Digital hygiene
 draft: false
 description: Make sure to keep secure!
-modified: 2026-12-11T17:29:11
+modified: 2026-12-16T17:03:47
 aliases:
 image: https://res.cloudinary.com/growdigital/image/upload/v1753896665/w_1920/f_auto/250613-cilgerran-dragonfly.webp
 altText:
@@ -25,3 +25,8 @@ Teenage-Gradient-3489
 ```
 
 - This password is easier to remember and to type.
+## Browsing
+- Don't use Google Chrome, as Google track *everything*. Use [Firefox](https://www.firefox.com/), [Brave](https://brave.com/download/), [Vivaldi](https://vivaldi.com/download/) or something similar. Even Microsoft Edge.
+- Use an ad-blocker to stop companies tracking you. The best one is [uBlock](https://github.com/gorhill/uBlock#ublock-origin) (what a surprise, Google removed it from the Chrome Store). There is also [Privacy Badger](https://privacybadger.org/).
+- If you can, use a VPN (Virtual Private Network) to stop your ISP tracking you. Eg [Proton](https://protonvpn.com/), [Nord](https://nordvpn.com/), [Surfshark](https://surfshark.com/vpn), [Windscribe](https://windscribe.com/). If you can’t install one on your computer, use a browser extension instead.
+- If you think I’m being paranoid, read this research about the state of web surveillance: [“We Take Your Privacy Seriously.”](https://websentinel.eu/research/). 
