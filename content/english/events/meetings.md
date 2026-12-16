@@ -7,13 +7,15 @@ caption: Partnership visit to the Beaver enclosure at Cefn Garthenor in July 202
 draft: false
 alias: /partnership-meetings/
 translationKey: partnership-meetings
-modified: 2026-09-25T10:39:58+01:00
+modified: 2026-12-15T09:52:57
 date: 2026-11-11T10:44:00+00:00
 ---
 ## Next meetings
 *Tuesday Meetings: 10am-4pm.*
-- Tuesday 19th January 2027 – Online
-- Tuesday 20th April 2027 - TBC & hybrid
+- Tuesday 19 January 2027 – Online
+- Tuesday 20 April 2027 - TBC & hybrid
+- Tuesday 20 July 2027 - TBC & hybrid
+- Tuesday 19 October 2027 - TBC & hybrid
 
 The Ceredigion Local Nature Partnership (LNP) holds quarterly meetings that bring together members of the public, organisations and practitioners with a shared interest in nature.
 

@@ -5,7 +5,7 @@ image: https://res.cloudinary.com/naturceredigion/image/upload/v1771518127/26021
 draft: false
 alias: /cyfarfodydd-y-bartneriaeth/
 translationKey: partnership-meetings
-modified: 2026-09-25T10:36:54+01:00
+modified: 2026-12-15T09:54:52
 date: 2026-11-11T10:44:00+00:00
 ---
 # Cyfarfodydd y Bartneriaeth
@@ -15,6 +15,8 @@ date: 2026-11-11T10:44:00+00:00
 _Cyfarfodydd dydd Mawrth: 10am-4pm._
 - Dydd Mawrth 19 Ionawr 2027 – A’r lein
 - Dydd Mawrth 20 Ebrill 2027 - TBC ac a’r lein
+- Dydd Mawrth 20 Gorffennaf 2027 - TBC ac a’r lein
+- Dydd Mawrth 19 Hydref 2027 - TBC ac a’r lein
 
 Mae Partneriaeth Natur Leol (PNL) Ceredigion yn cynnal cyfarfodydd chwarterol sy'n dwyn ynghyd aelodau o'r cyhoedd, sefydliadau ac ymarferwyr sydd â diddordeb cyffredin mewn natur.
 
